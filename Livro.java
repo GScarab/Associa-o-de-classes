@@ -4,8 +4,8 @@ import java.util.List;
 public class Livro {
 
     private String titulo;
-    private Autor autor; // Associação simples
-    private List<Capitulo> capitulos = new ArrayList<>(); // Composição
+    private Autor autor;
+    private List<Capitulo> capitulos = new ArrayList<>();
 
     public String getTitulo() {
         return titulo;
